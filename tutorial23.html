@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation</title>
+    <style>
+        .navbar{
+            background-color: black;
+            border-radius: 30px;
+        }
+        .navbar ul{
+            /* back ground color ko vapis lane ke liye */
+            overflow: auto;
+            text-decoration: none;
+        }
+        .navbar li{
+            float: left;
+            /* bullet ko htane ke liye list-style ka use karte h */
+            list-style: none;
+            margin: 13px 20px;
+            text-decoration: none;
+           
+
+        }
+        .navbar li a{
+             padding: 4px 4px;
+            /* under line ko htane ke liye */
+            text-decoration: none;
+            color:white
+
+        }
+         .navbar li a:hover{
+         background-color: red;
+        }
+       
+        .search{
+            float: right;
+            color: white;
+            padding: 12px 75px;
+        }
+        .navbar input{
+            border: 2px solid black;
+            border-radius: 14px;
+            padding: 3px 18   px;
+            width: 129px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <!-- aesa likhte h to under line aati h -->
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact Us</a></li>
+                   <div class="search">
+                <input type="text" name="search" id="search" placeholder="search this webside">
+                    </div>
+            </ul>
+
+
+        </nav>
+    </header>
+
+</body>
+
+</html>

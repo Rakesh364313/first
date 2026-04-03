@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on Selectors</title>
+    <Style>
+        h1{
+            background-color: red;
+            color: black;
+            font-size: bold;
+            text-align:center ;
+
+        }
+        /* div ke ander jitne bhi p paragraph h un pr ye properties lagu ho jayegi bhale hi bich me kuchh bhi use kare lekin ander p hote hi ye properties lagu ho gayegi*/
+        div p{
+            color: yellow;
+            background-color: aqua;
+            font-weight: bold;
+        }
+        /* only div ke ander li or li ke ander wale p pr hi laagu hogi */
+         div li p{
+            color: yellow;
+            background-color: rgb(78, 21, 170);
+            font-weight: bold;
+        }
+        /* div >p jb div ke ander just agla element p ho tb hi laagu hoga */
+         div> p{
+            color: yellow;
+            background-color: rgb(122, 4, 149);
+            font-weight: bold;
+        }
+        /* jb div ka pichhala element p to ye laagu hogu yani p ke just uper div hona chahiye but div >p me p div ke ander hona jaruri h*/
+        div + p{
+            color: white;
+            background-color: rgb(3, 126, 142)   ;
+
+
+        }
+  
+    </Style>
+</head>
+<body>
+    <h1>This is more no Selectors</h1>
+    <div class="container">
+        <div class="row">
+            <ul>
+                <li class="item"><p>This is another paragraph inside li</p></li>
+            </ul>
+            <p>This is a parsgraph</p>
+        </div>
+
+       <p>This is another paragraph</p>
+
+    </div>
+    <p>This is outermost paragraph</p>
+    
+</body>
+</html>

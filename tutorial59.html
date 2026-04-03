@@ -1,0 +1,86 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Dates</title>
+</head>
+<body>
+    <div class="container">
+      This is a Container
+    </div>
+    <script>
+        console.log("This is date and time tutorial");                 
+        //   Date print 
+        let now = new Date();
+        console.log(now);
+
+         let dt = new Date(0);
+        console.log(dt);
+
+        // 2 nd method
+        let newdate = new Date("2028-09-30");
+        console.log(newdate);
+    //  let newdate1 = new Date(year,months, date, hours,minuts ,seconds,milliseconds);
+     let d   = new Date(3020,4,6,9,3,2,34);
+     coonsole.log(d);
+
+     let dp = d.getDay();
+     console.log("The day is ",dp);
+
+     let mt = d.getMonth();
+     console.log("The month is ",mt);
+
+     let hr = d.getHours();
+     console.log("The hour is ",hr);
+    </script>
+
+    
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Dates</title>
+</head>
+<body>
+  <div class="container">
+    This is a Container
+  </div>
+
+  <script>
+    console.log("This is date and time tutorial");
+
+    // Current date and time
+    let now = new Date();
+    console.log("Current date and time:", now);
+
+    // Date at Unix Epoch (Jan 1, 1970)
+    let dt = new Date(0);
+    console.log("Epoch start date:", dt);
+
+    // Date from a date string
+    let newDate = new Date("2028-09-30");
+    console.log("Parsed date (2028-09-30):", newDate);
+
+    // Date using components: year, month (0-indexed), day, hour, minute, second, millisecond
+    let futureDate = new Date(3020, 4, 6, 9, 3, 2, 34);
+    console.log("Future date (3020-05-06 09:03:02.034):", futureDate);
+
+    // Get day of the week (0=Sunday, 6=Saturday)
+    let day = newDate.getDay();
+    console.log("The day of the week is:", day);
+
+    // Get month (0=January, 11=December)
+    let month = newDate.getMonth();
+    console.log("The month is:", month);
+
+    // Get hour from newDate (which defaults to midnight)
+    let hour = newDate.getHours();
+    console.log("The hour is:", hour);
+  </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Functions</title>
+</head>
+<body>
+    <div class="container">
+        This is arrow function Tutorial.
+    </div>
+    <script>
+        // function greet(){
+        //     console.log('Good Morning')
+        // }
+        //  greet();
+
+        // 2nd method to define function with arrow function
+        let greet = ()=> {
+            console.log('Good Morning every one');
+        }
+
+        setTimeout(() => {
+           console.log("we are inside settimeout");   
+        },3000)  //yha () => {}   itna part function ko denote krta h
+
+
+        let sum = (a,b)=> {    // isme return likhne ki bhi jarut nhi h
+           return a+b;
+        }
+
+        // 2nd method to decelere no need to write return type
+        let sum2 = (a,b) => a+b;
+
+        let half = a =>a/2;  // ye a ko half kr dega
+
+        //  ek or method to define function
+        let p = () => console.log('Good Morning');
+
+        // for object ke liye functions
+        let obj1 = {   // yha this bahr wale names ke liye use kiya h
+            names:["rakesh","Rohan","skillf","Harry"],
+            speak(){
+                this.names.forEach((e )=> {
+                    console.log("kukdoo koo"+e)
+                });
+            }
+        }
+        obj1.speak();  //function call
+
+        let obj2 = {   // yha this bahr wale names or greet ke liye use kiya h
+            greeting: "Good Morning",
+            names:["rakesh","Rohan","skillf","Harry"],
+            speak(){
+                this.names.forEach((e )=> {
+                    console.log(this.greeting+"kukdoo koo"+e)
+                });
+            }
+        }
+        obj2.speak();  //function call
+    </script>
+    
+</body>
+</html>

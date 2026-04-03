@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <style>
+        .container{
+            display: grid;
+            grid-gap: 1rem;
+            grid-template-areas: 
+            'navbar navbar navbar navbar'
+            'section section section aside'
+            'footer footer footer footer' ;
+
+        }
+        .item{
+            background-color: yellowgreen;
+            border: 4px solid black;
+        }
+        #navbar{
+            grid-area: navbar;
+        }
+        #section{
+            grid-area: section;
+        }
+        #aside{
+            grid-area: aside;
+        }
+        footer{
+            grid-area: footer;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="navbar">
+          Home About Contact Us  
+        </div>
+        <div id="section" class="item">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore libero minima officia ipsam? Voluptate expedita similique ullam sed repudiandae alias excepturi est qui architecto aspernatur, quia nihil doloribus rerum reprehenderit officiis deserunt numquam fuga.
+        </div>
+        <div class="item" id="aside">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, consequatur sint. Nisi officiis ea sed rem. Natus, vitae rerum saepe quaerat expedita animi ducimus nulla pariatur est laborum cum quisquam, error alias eveniet laboriosam iusto dolor ea minima quia? Ad ipsam dicta numquam necessitatibus quis libero doloremque nulla, dolorem ipsa ullam tempore modi sapiente dolorum. Repellat ipsam fugiat maiores et corrupti facilis nulla reiciendis, exercitationem deserunt id, natus numquam. Mollitia rem obcaecati et dolorem veritatis ea repudiandae corrupti esse vel magnam. Fugiat delectus reiciendis blanditiis ipsum deserunt obcaecati iure dolores eaque nam consectetur. Aliquam deleniti est quas animi, similique quae?
+        </div>
+        <footer class="item">Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eos magni corrupti veniam recusandae praesentium ut, animi doloribus cupiditate, doloremque quo. Ipsum numquam voluptatum ducimus, cumque architecto repellendus dicta officiis nihil soluta provident vitae eius, nobis temporibus doloribus dolorum nisi repellat delectus atque. Debitis exercitationem amet cum dolorum adipisci in suscipit qui at hic facilis, dolorem sunt error assumenda commodi placeat perspiciatis atque excepturi quidem architecto illum incidunt vel. Sit, ratione consectetur sequi fuga maiores, voluptatem delectus odio aspernatur et suscipit molestias, similique voluptas in fugit perspiciatis animi sed? Libero accusamus tempora molestias placeat blanditiis eligendi, beatae amet voluptatum laudantium.</footer>
+
+        <!-- <div class="item">Item-1</div>
+        <div class="item">Item-2</div>
+        <div class="item">Item-3</div>
+        <div class="item">Item-4</div>
+        <div class="item">Item-5</div>
+        <div class="item">Item-6</div>
+        <div class="item">Item-7</div>
+        <div class="item">Item-8</div>
+        <div class="item">Item-9</div>
+        <div class="item">Item-10</div>
+        <div class="item">Item-11</div>
+        <div class="item">Item-12</div>
+        <div class="item">Item-13</div>
+        <div class="item">Item-14</div> -->
+
+    </div>
+    
+</body>
+</html>

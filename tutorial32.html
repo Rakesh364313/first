@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atribute and nth child pseudo Selectors</title>
+    <style>
+        .container{
+            display: block;
+            width: 233px;
+            margin:auto;
+
+        }
+        input{
+            display: block;
+        }
+        /* type =text wale me change karne ke liye */
+        input[type='text']{
+            padding: 23px;
+            border:2px solid red ;
+        }
+        /* pseudo selectors */
+        a[target]{
+            font-size: 44px;
+            color: violet;
+        }
+        
+         a[target='_self']{
+            font-size: 44px;
+            color: rgb(7, 82, 112);
+        }
+
+        input[type='email']{
+            color: yellowgreen;
+            border: 4px solid black;
+        }
+        /* li ke kisi indivisual item ka color vagera set karne ke liye */
+        /* This will apply for fifth child */
+        li:nth-child(5){
+            color: aqua;
+        }
+        /* har second element pr lagane ke liye */
+        /* n=0 se start hoga always */
+        li:nth-child(2n+0){
+            color: red;
+        }
+        /* odd child */
+        li:nth-child(odd){
+            background-color: yellow;
+
+        }
+        /* Even child */
+        li:nth-child(even){
+            background-color: rgb(10, 116, 77);
+            
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h1><a href="http://google.com" target="_blank">Go to google</a></h1>  <!--/*t arget="_blank" ka use new tab me kholne ke liye kiya h*/-->
+        <h1><a href="http://facebook.com" target="_self">Go to facebook</a></h1>
+        <form action="" class="form control">
+            <input type="text" placeholder="Enter your name">
+             <input type="email" placeholder="Enter your email">
+            <input type="password" placeholder="Enter your password">
+            <input type="submit" value="Submit">
+        </form>
+        <ul>
+            <li class="item" id="item-1">Item 1</li>
+            <li class="item" id="item-2">Item 2</li>
+            <li class="item" id="item-3">Item 3</li>
+            <li class="item" id="item-4">Item 4</li>
+            <li class="item" id="item-5">Item 5</li>
+            <li class="item" id="item-6">Item 6</li>
+            <li class="item" id="item-7">Item 7</li>
+            <li class="item" id="item-8">Item 8</li>
+            <li class="item" id="item-9">Item 9</li>
+            <li class="item" id="item-10">Item 10</li>
+            <li class="item" id="item-11">Item 11</li>
+        </ul>
+    </div>
+    
+</body>
+</html>

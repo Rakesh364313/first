@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="block">
+        <p class="pragraph">Wel come to my Web side</p>
+    </nav>
+    <div class="block">
+        <h4>Hey There,My name is <span id="username">Rakesh Prajapat:</span></h4>
+        <p class="pragraph">Here is code for you</p>
+        <pre><code>console.log("I am Rakesh Prajapat")</code></pre>
+    </div>
+    <div>
+        <div>
+            <h3>This is Div 2</h3>
+        </div>
+    </div>
+
+    <script>
+        
+        /*
+        selectors in 
+        -tag name
+        -id #
+        -class .
+
+        */
+    //    const bo = document.querySelector("body"); // querySelector me tag ko likhte h
+    //    bo.innerHTML ="<h1>Hacked!!</h1>";  // body part me jo bhi likha h .innerHTML = jo bhi likha h vo print ho jayega
+     // ab div part pr query selector lagate h
+    //  const r = document.querySelector("div");
+    //  r.innerHTML="<h1>Hacked!!</h1>";  //only sbse upar upar wale div me change hoga 
+
+     // sare div me change karne ke liye querySelectorall ka use karte h
+
+
+     const use = document.querySelector("#username"); // id ke liye # ka use karte h
+     use.innerHTML = "Rakesh Prajapat";  //piyush ki jagah Rakesh name ho jayega
+     use.innerText = "<h1>Rakesh Prajapat</h1>";  // jo likha h vo h jesa hi print ho jayega
+
+
+     const classs=document.querySelector(".block");
+     console.log(classs.innerHTML);
+    </script>
+    
+</body>
+</html>

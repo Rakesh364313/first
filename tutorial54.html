@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaction using alert,Confirm and prompt</title>
+</head>
+<body>
+    <div class="container">
+        This is a page
+    </div>
+    <script>
+        // alert in in-browser javaScript as a argument string  -- Does not return anything
+        alert("This is a massage");  // let a =  alert("This is a massage"); aesa nhi likh skte h error dega
+
+        let name = prompt("what is your name?","Guest");  //prompt(message?: string, Default?:string):string
+        console.log(name)
+
+        // second method bina name
+        // let name1 = prompt("what is your name?");
+        //  console.log(name1)
+
+        // post ko delet ka massege dena
+        let deletpost = confirm("Do you really want to delete this post?");
+        console.log(deletpost);  // ye boolean funtion return krta h
+        if(deletpost){
+            console.log("Ypur post has been deleted successfully")
+        }
+        else{
+            console.log("Ypur post has not been deleted")
+        }
+
+    </script>
+    
+</body>
+</html>

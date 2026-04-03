@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* css posotion: static(default) ,absolute,relative,fixed,sticky*/
+         .container{
+            /* background-color: aqua; */
+           border:2px solid black;
+           height: 3444px;
+           background-color: aqua;
+        }
+        .box {
+            display: inline-block;
+            border: 2px solid red;
+            width: 150px;
+            height: 150px;
+            margin: 2px;
+
+        }
+        
+
+        #box3 {
+            /* position always static hi hoti isse koi phark nhi padega likhne se */
+            position: static;
+
+            /* absolute se isse box3 box4 ke upar aa jayega over lap */
+            /* position: absolute ; */
+
+            position: relative;
+            /*relative use karne ke baad top bottom vagera use karke adjust kar skte h(relative to its normal possition )*/
+            /* left: 34px;
+             top: 45px;*/
+
+            /* position fix karne ke baad box 3 khi nhi jayega screen scroll karne pr bhi ek jagah hi rahega */
+            position: fixed;
+            right: 5px;
+            /* absolute : relative to the position of its first parent */
+
+            /* sticky me jha h boxvhi pr chipak jayega or scroll karne pr bhi hme screen pr dikhai dega*/
+            /* position: sticky;
+            top:2px; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box" id="box3">3</div>
+        <div class="box" id="box4">4</div>
+    </div>
+
+</body>
+
+</html>

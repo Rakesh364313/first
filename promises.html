@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <nav class="block">
+        <p class="pragraph">Wel come to my Web side</p>
+    </nav>
+    <div class="block">
+        <h4>Hey There,My name is <span id="username">Rakesh Prajapat:</span></h4>
+        <p class="pragraph">Here is code for you</p>
+        <pre><code>console.log("I am Rakesh Prajapat")</code></pre>
+    </div>
+
+    <button id="bottons">Click Me </button>
+
+    <script>
+        let a = 10;
+        let b = 20;
+
+         let result = a+b;
+         console.log(result);
+        // await ka use task ko complite hone ke liye use karte h
+         async function getdata(){
+            let resultfromServer =await fetch(  // ye promise karta h kaam ko complite hone ka to time bhi lag sakta h
+         "https://jsonplaceholder.typicode.com/posts"
+           );
+         console.log(await resultfromServer.json());
+
+         }
+           getdata();
+    </script>
+    
+</body>
+</html>

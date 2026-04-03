@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Tutorial</title>
+    <style>
+        .container{
+            height: 544px;
+            width: 100%;
+            border: 2px solid black;
+            /* display ko flex karne se vertical box me aa jayenge */
+            /* Initialize the container as a flex box */
+            display: flex;
+            /* flex prperties foe flex container */
+            /* yha mene sari properties ko override kiya jo sabse niche h only vhi flow karega compiler */
+            flex-direction: row;  /*row ke ander adjust ho jayenge sare box|| vese always by default box row wise hi hote h */
+            flex-direction: column;  /*coloumn ke ander adjust ho jayenge sare box*/
+            flex-direction: row-reverse;  /*row reverse  karne se right to left box arrange ho jayenge*/
+            flex-direction: column-reverse;/*column-reverse karne se bottom to top box arrange ho jayenge*/
+            /* vedio number 28 me dekhe rap hota jayega */
+             flex-direction: row;
+            flex-wrap: wrap;
+            /* jb hme direction or  wrap dono ko ek sath set karna ho to flex-flow:direction warp ka use karte h */
+            flex-flow: row-reverse wrap;
+
+            /* sare box ko center karne ke liye justify-content:center ka use karte h */
+            justify-content: center;
+            /* iska use hm sare box ke bich ke space ko equal karne ke liye use karte h isme coner wale box ko equal space nhi milta h like jitna bich walw box ko milta h*/
+            justify-content: space-between;
+            /* iska use hm coner wale box ko border and box ke bich ka space ko  equal space dene ke liye use karte h */
+            justify-content: space-evenly;
+            /* isme box box ke bich duguna space and corner wale ko one x ya single space milta h */
+            justify-content: space-around;
+
+            /* sare box ko verticaly center karne ke liye align-items:center ka use karte h */
+            align-items: center;
+
+            /* isse sare box niche arrange ho jayenge */
+            /* align-items: flex-end; */
+            /* box ke bich space equal bna rahe  */
+            /* align-items: stretch; */
+
+
+        }
+        .item{
+            width: 200px;
+            height: 200px;
+            background-color: tomato;
+            border: 2px solid green;
+            margin: 10px;
+            padding: 3px;
+        }
+        /* flex properties for a flex item */
+        #item-1{
+            /* jiska order jyada hoja vo box sabse last me chala jayega */
+            order: 2;
+            /* jis box ke ander flex-grow ka use karte h to inspect karse jaise jaise size badhate h vese vese size incrise hoti jati h */
+            flex-grow: 2;
+            /* flex-shrink ka use actual box ki size se bhi km kar skte h but aesa flex-grow mw nhi hota h */
+            /* shirnk yani chhota hota actual size se but actual size se bda bhi hota h lekin flex-grow actual size se chhota nhi hota only bda ho skta h */
+          flex-shrink: 2;
+
+        }
+
+        #item-2{
+          order: 40;
+          /* item 2 ka flex-grow value jyada h to ye jyada teji se size ko adjust kar skta h */
+          flex-grow: 3;
+          /* flex-shrink ka use actual box ki size se bhi km kar skte h but aesa flex-grow mw nhi hota h */
+          flex-shrink: 3;
+
+          /* when flex-direction is set to row flex-basis: will control width */
+           /* when flex-direction is set to coloumn flex-basis: will control height */
+           flex-basis: 260px;
+          
+
+        }
+
+        #item-3{
+            /* short cut flex:grow shrink basis */
+            /* flex:4 4 433px; */
+
+            align-self: normal;
+            align-self: flex-end;
+            align-self: flex-start;
+            align-self: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>This is Flexbox Tutorial</h1>
+    <div class="container">
+        <div class="item" id="item-1">First Box</div>
+        <div class="item" id="item-2">Second Box</div>
+        <div class="item" id="item-3">Third Box</div>
+        <!-- flex propert for a flex item ke sath hm ek baar ke liye 3 box lka hi use karenge -->
+        <!-- <div class="item" id="item-4">Fourth Box</div>
+        <div class="item" id="item-5">Fifth Box</div>
+        <div class="item" id="item-6">Sixth Box</div> -->
+    </div>
+    
+</body>
+</html>

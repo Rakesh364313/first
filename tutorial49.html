@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javaScript | Strings and String Methods </title>
+</head>
+<body>
+    <div class="container">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque iure suscipit deleniti. Illo deleniti, atque porro vitae velit veniam corporis assumenda voluptate tenetur minima rerum unde a accusamus iste explicabo? Incidunt ipsam dolores sit.</p>
+    </div>
+
+    <script>
+       var r=  "this" 
+       var p= 'thi"s'  //jb double " ko print karwana ho
+       var a="thi's"   //jb single '   ko print karwana ho
+       console.log(r);
+       console.log(p);
+       console.log(a);
+       var string='thi"s';
+       var name='rakesh';
+       var channel='rakesh is a good boy';
+       var temp=`${name} is a nice person and he has a channel called ${channel}`;
+       console.log(string + name );
+       console.log(temp);
+
+       var len = name.length;
+       console.log(`length of name is ${len}`);
+
+       console.log("hello \\n world\nHarry") // jb \n ko print karwana ho to hm \\n ka use krte h
+
+    //    new methods to declear string
+    var y = new String("this");
+    console.log(y);
+
+    </script>
+
+</body>
+</html>

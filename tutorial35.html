@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables and Custom Properties</title>
+    <style>
+        /* sb jgah variable ko use karne ke kiye root ka use karte h like global variable */
+        :root{
+            /* isko hr jagah use kr skte h */
+            --box-love:rgb(13, 130, 219); 
+            --primary-color:rgb(9, 145, 107);
+            --maxw:333px;
+        }
+        .box{
+            /* variable css me aese define krte h ek me change karne se jha pr bhi use kiya sare change ho jayenge */
+            /* variable ka iscope only .box dibbe ke ander hi rahega uske baad vo kaam nhi karega */
+            --box-rakesh:red;
+            --box-color:violet;
+
+            width: 200px;
+            height: 200px;
+            background-color:var(--box-color);
+            border: 2px solid var(--box-rakesh);
+            margin: 2px 9px;
+
+        }
+        .container{
+            max-width: var(--maxw);
+            background-color: var(--box-love);
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    
+    
+
+    
+</body>
+</html>

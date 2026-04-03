@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    const student =["piyush","Rakesh","jhohn","kuldeep"];
+    function print(p){
+        console.log(p);
+    }
+    student.forEach(print);//as a argument leta h (p) likhne ki need nhi h
+
+  // 2 nd method to declear for each loop
+   const student1 =["piyush","Rakesh","jhohn","kuldeep"];
+   student1.forEach((val)=>console.log(val));  //using arrow functions or ye always argument leta h like val kuchh bhi de skte h
+//   issi trah map function hota h
+student1.map((value)=>console.log(value));
+
+   </script>
+
+    
+</body>
+</html>

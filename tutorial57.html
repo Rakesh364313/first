@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Events</title>
+</head>
+<style>
+   #rk{
+    padding:10px 14pxx;
+    background-color: red;
+    border: 2px solid black;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+   }  
+</style>
+<body>
+    <div class="container">
+        <h1>This is my heading</h1>
+        <p id="pr">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut explicabo autem possimus culpa ad doloremque consequatur voluptate sed eum? Earum soluta eum, magnam minus odio ex rem iusto obcaecati temporibus libero quis laboriosam quas excepturi ipsa amet praesentium quasi nihil!</p>
+
+    </div>
+    <button id="rk" onclick="togglehide()">Show/Hide</button>
+
+    <script>
+       function togglehide(){
+       let rk = document.getElementById('rk');
+        let pr = document.getElementById('pr');
+
+        if(pr.style.display != 'none'){
+            pr.style.display = 'none';
+        }
+        else{
+            pr.style.display = 'block';
+        }
+       }
+    </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Selectors & more desining</title>
+</head>
+<style>
+    .container{
+        border: 2px solid red ;
+        background-color:rgb(180, 216, 72) ;
+        padding: 34px;
+        margin: 34px;
+        width: 666px;
+
+    }
+    .btn{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: rgb(186, 29, 29);
+        padding: 5px;
+        border: none;/* jb hme border nhi dene wale h*/
+        font-size: 14px;
+        cursor: pointer;
+        border-radius: 5px;
+
+
+    }
+    a{
+        text-decoration: none;/*Read more ke niche ki under line ko htane ke liye use kiya h*/
+    }
+    /* jb us pr tir lekar jaye to konsa color show karega */
+    a:hover{
+        color: aquamarine;
+        background-color:purple;
+
+    }
+    /* jb ek baar usko open kar liya uske baad uska color change ho jana chahiye */
+    a:visited{
+        color: yellowgreen;
+
+    }
+    a:active{
+        background-color: blueviolet;
+
+    }
+
+    /* button ka change karne ke liye usme jo class use kiya uska use akrte h */
+    .btn:hover{
+          color: rgb(146, 219, 109);
+        background-color:rgb(187, 87, 142);
+        /* jb hm boder ko dikhana chahte h tb */
+        /* border: 2px solid black; */
+
+
+    }
+</style>
+<body>
+    <div class="container" id="cont1">
+         <h4>This is my heading</h4>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat, at quidem. Possimus error pariatur molestias, corporis mollitia dolorum magni repudiandae repellat ea fugiat harum id?</p>
+    <a href="https://google.com" class="btn">Read more</a>
+
+    <button class="btn">Contact Us</button>
+    </div>
+
+   
+    
+</body>
+</html>

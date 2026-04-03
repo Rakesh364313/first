@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope and conditonals    </title>
+</head>
+<body>
+    <div>
+        <ul>
+            <li>item-1</li>
+            <li>item-2</li>
+            <li>item-3</li>
+            <li>item-4</li>
+            <li>item-5</li>
+            <li>item-6</li>
+            <li>item-7</li>
+        </ul>
+    </div>   
+    <script>
+        //  var ko update krne ke baad error nhi deta  yani same variable ko two time define kar skte h
+        var string1="this is a string1"
+        var string1="this is a string2"
+        console.log(string1);
+
+
+    //  let ek block element h
+    let a="u";
+    {
+        let a = "u6"
+        console.log(a);  //output u6 aayega kyuki let ek block element h
+    }
+    console.log(a);  //output u aayega kyuki let ek block element h to block ke ander hoga to block wala print krta h block ke bahr hoga to block ke bahar ka print karega
+
+    const b="this canot be changed";  
+    // b=" I want to change this. This cannot bre changed"    //error dega kyuki  const ko change nhi kr skte h
+    console.log(b); 
+
+    let age=34;
+    if(age>18){
+        console.log("you can drink water");
+    }
+    else if(age==4){
+        console.log("you have 4 glass drink water   ");
+    }
+    else{
+        console.log("you can drink cold drink");
+    }
+
+
+    const cup =45;
+    switch (cup) {
+        case 4:
+            console.log("4 cups")
+            break;
+    
+            case 41:
+            console.log("41 cups")
+            break;
+    
+            case 42:
+            console.log("42 cups")
+            break;
+    
+            case 43:
+            console.log("43 cups")
+            break;
+    
+        default:
+             console.log("Nothing")
+            break;
+    }
+    
+    </script>                     
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // create funtion 
+        function rakesh(){
+            console.log("I am Rakesh Prajapat");
+        }
+        // function calling
+        rakesh();
+        rakesh();
+        rakesh();
+        rakesh();
+
+        function sum(a,b){
+            console.log(a+b);
+        }
+        sum(15,8);
+       //  2 nd method to declear the funtion
+        function multiply(a,b){
+            return a*b;
+        }
+        let p = multiply(10,10);
+        console.log(p);
+
+        // 3 rd method to declear the function
+        function div(a,b){
+            let d = a/b;
+            return d;
+        }
+        let ans = div(100,10);
+        console.log(ans);
+
+        // unlimited argument accept
+        function addnumber(){
+            let sum =0;
+            for(let i =0;i<arguments.length;i++){
+                sum = sum +arguments[i];
+            }
+            return sum;
+        }
+        let result = addnumber(10,23,45,67,89,54);
+        console.log(result); 
+
+        // 2 nd method to declear unlimted function
+         function sumnumber(...number){   // spread operator in js
+            let sum =0;
+            for(let i =0;i<number.length;i++){
+                sum = sum +number[i];
+            }
+            return sum;
+        }
+        let result1 = sumnumber(10,23,45,67,89,54);
+        console.log(result1); 
+
+         function sumnumber(...rakesh){   // spread operator in js
+            let sum =0;
+            for(let i =0;i<rakesh.length;i++){
+                sum = sum +rakesh[i];
+            }
+            return sum;
+        }
+        let result2 = sumnumber(10,23,45,67,89,54);
+        console.log(result2); 
+    </script>
+    
+</body>
+</html>

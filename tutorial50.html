@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javasript functions</title>
+</head>
+<body>
+    <script>
+        var str = "my name is rakesh prajapat";
+        console.log(str);
+       
+        //first occurence of a substring
+        var position=str.indexOf('is');
+         console.log(position);
+
+
+          //last occurence of a substring
+        var position=str.lastIndexOf('is');
+         console.log(position);
+
+         // index 0 se start hoga 1se 5 ke bhi ka print krega
+         var substr= str.slice(1,5);
+         console.log(substr);
+
+        var replaced=str.replace('rakesh','ap prajapat')   // aesa krne se rakesh ki jgah ap prajapat replaced ho jayega
+        console.log(replaced); //aesa kane se str wali string me koi change nhi hoga
+
+        console.log(str.toUpperCase())
+       // two string ko jodna yani concat karna
+    //    str wali string ke last me New string add ho jayega
+        var newString = str.concat('New string');
+        console.log(newString);
+
+        var rakesh= "   this is         contains     whitespaces     ";//trim function di gai string ko starting and ending se only whitespace ko remove kar deta h
+        console.log(rakesh);
+        console.log(rakesh.trim())
+       //index 3 pr konsa char h usko print kar do
+        var char3 = str.charAt(3);
+        console.log(char3);
+        // charctor code ke liye ye use kre not important
+        var char3 = str.charCodeAt(3);
+        console.log(char3);
+
+    </script>
+    
+</body>
+</html>

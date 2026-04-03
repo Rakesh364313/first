@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+</head>
+<body>
+
+    <h1>Weather App</h1>
+    <input type="text" id="city-input" placeholder="Enter city name" />
+    <button id="searchbutton">Search</button>
+
+    <script>
+        const button = document.getElementById("searchbutton");
+        const city = document.getElementById("city-input");
+        console.log("I am Rakesh Prajapat");
+
+        async function getdata(cityName) {
+            try {
+                const promise = await fetch(
+                    `http://api.weatherapi.com/v1/current.json?key=53aced9a95924ffab7782719252206&q=${cityName}&aqi=yes`
+                );
+                if (!promise.ok) throw new Error("Network response was not ok");
+                return await promise.json();
+            } catch (error) {
+                console.error("Fetch error:", error);
+                return null;
+            }
+        }
+
+        button.addEventListener("click", async () => {
+            const value = city.value.trim();
+            if (value) {
+                const result = await getdata(value);
+                if (result) {
+                    console.log("Weather Result:", result);
+                } else {
+                    console.log("Could not fetch weather data. Please check the city name.");
+                }
+            } else {
+                console.log("Please enter a city name.");
+            }
+        });
+    </script>
+
+</body>
+</html>

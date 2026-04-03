@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        This is my container
+    </div>
+    <script>
+        let jsonobj = {
+            name: "Harry",
+            channel: "CWH",
+            friend: "Rohan Das",
+            food: "Bhindi"
+        }
+        console.log(jsonobj);
+        let myJsonstr = JSON.stringify(jsonobj);
+        console.log(myJsonstr);
+
+        myJsonstr.replace('Harry','Larry'); //Harry ko replace kar do Larry se
+         console.log(myJsonstr);
+
+         let newjsonobj = JSON.parse(myJsonStr);//JSON.parse ek string ko leta h
+         console.log(newjsonobj);
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visibility and z-index</title>
+    <style>
+        .box{
+            width:170px ;
+            height: 170px;
+            border: 2px solid black;
+        }
+        #box1{
+            position: relative;
+            top:49px;
+            /* z-index value jiska sabse bda h vs sabse uper hoga box */
+            z-index:-16px;
+            background-color: rgb(41, 181, 74);
+        }
+         #box2{
+            position: relative;
+            top:34px;
+            /* z-index value jiska sabse bda h vs sabse uper hoga box */
+            z-index:-160px;
+
+            /* z-index: will work only for position: relative,absolute.fixed or sticky; */
+            
+            
+            /* isse only box hide ho jayega but box ki size hme dikhai degi */
+            /* visibility: hidden; */ /*will hide the element but will show its empty space*/
+            /* display :none karne se box or box ki jagah kono hide ho jayegi remender box hme ek sath dikhai denge*/
+            /* display: none; */
+            background-color: rgb(156, 168, 24);
+        }
+         #box3{
+            background-color: rgb(10, 227, 194);
+        }
+         #box4{
+            background-color: rgb(98, 8, 182);
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"></div>
+    <div class="box" id="box2"></div>
+    <div class="box" id="box3"></div>
+    <div class="box" id="box4"></div>
+    
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=4, initial-scale=1.0">
+    <title>CSS Grid Tutorial</title>
+    <style>
+        /* ab yha container grid bn gya */
+        .container{
+            display: grid;
+            grid-template-columns: 300px 100px 100px;  /*yha hmne tin column bna diye jinki width according hmne de di h*/
+            grid-template-columns: 300px 100px auto;
+            grid-template-columns: 300px auto 100px;
+            grid-template-columns: 1fr 4fr 1fr;  /*1:4:1 ke ratio me divide ho jayega*/
+            grid-template-columns: repeat(2,auto); /*2 column banege baki niche apane aap adjust hote jayenge*/
+            grid-template-columns: repeat(3,auto); /*3 column banege baki niche apane aap adjust hote jayenge*/
+              
+            
+        }
+        .item{
+            
+            background-color: aqua;
+            border: 2px solid black;
+            margin: 3px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container"> <!--yha container grid bn gya or bki 9 grid item bn gye-->
+        <div class="item">This is Item-1</div>                    
+        <div class="item">This is Item-2</div>
+        <div class="item">This is Item-3</div>
+        <div class="item">This is Item-4</div>
+        <div class="item">This is Item-5</div>
+        <div class="item">This is Item-6</div>
+        <div class="item">This is Item-7</div>
+        <div class="item">This is Item-8</div>
+        <div class="item">This is Item-9</div>
+    </div>
+    
+</body>
+</html>

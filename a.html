@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    <div class="container">
+        This is about loops
+    </div>
+    <script>
+        console.log("I am Rakesh prajapat");
+        let i=0;
+        for(i=0;i<10;i++){
+             console.log(i);
+             console.log("I am Rakesh prajapat");
+        }
+        // for each loop se 
+        let friends = ["rakesh","rajnikant","omaasati","vikash"];
+        friends.forEach(function f(element){
+            console.log("Hello india "+element)
+        })
+
+        // 2nd method
+        for(element of friends){
+             console.log("Hello india "+element+"for modern java script");
+        }
+
+        // use this loops tp iterate over objects in java script
+        let employee = {
+            name :"Harry",
+            salary :20,
+            channel:"CWH"
+        }
+        for(key in employee){
+            console.log(`The ${key} of employee is ${employee[key]}`)
+        }
+
+        // while loops in js
+        let p=0;
+        while(p<10){
+            console.log(p);
+            p++;
+        }
+
+        // do while loop
+        let r = 5;
+        do{
+            console.log("i am rakesh prajapat");
+        }
+        while(r<10){
+             console.log(r); 
+             r++;
+        }
+
+
+
+
+    </script>
+    
+</body>
+</html>

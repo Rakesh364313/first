@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // normal function
+      const result = (a,b)=>{
+            return a+b;
+        }
+        result(10,20);
+
+        //  callback function 1 st method
+        function add(a,b,callback){
+            let p = a+b;
+            callback(p); //function calling
+        }
+        add(20,40,(result)=>{console.log("The result is :"+result)});
+
+        // multiply two numbers
+        function mul(p,q,call){
+            let r = p*q;
+            call(r);
+        }
+        mul(16,5,(res)=>{console.log("The multiply result is:"+res)});
+
+        // 2 nd method to callback function
+        function greet(name,callb){
+            console.log("Hello"+name);
+            callb();
+        }
+        function sayThank(){
+            console.log("Thank you for visiting");
+        }
+        greet("Rakesh",sayThank);  // callb ki jagah 2 nd typr se function define kar diya without using arrow functions                         
+    </script>
+    
+</body>
+</html>

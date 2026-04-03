@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before and after pseudo Selectors</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background-color: rgb(7, 8, 8);
+            color: white;
+            /* background: url('https://media.istockphoto.com/id/2171027461/photo/close-up-of-real-estate-agent-giving-new-house-keys-to-a-couple-of-buyers.jpg?s=1024x1024&w=is&k=20&c=zEgNJqLy2mPOQ_3Kqj5SiBvMJvIWW3bFNjjbLoplklA=') no-repeat center center/cover; */
+        }
+        header::before{
+            background: url('https://media.istockphoto.com/id/2171027461/photo/close-up-of-real-estate-agent-giving-new-house-keys-to-a-couple-of-buyers.jpg?s=1024x1024&w=is&k=20&c=zEgNJqLy2mPOQ_3Kqj5SiBvMJvIWW3bFNjjbLoplklA=') no-repeat center center/cover;
+            content: "";
+            position: absolute;
+            top:0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.5;
+
+        }
+        section{
+            height: 344px;
+            border:2px solid red ;
+
+            margin: 3px 230px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .navigation{
+            font-size: 20px;
+            display: flex;
+
+           
+        }
+
+        li{
+            list-style: none;
+            padding: 20px 23px;
+        }
+  /* content ko likhne ke liye use karte h */
+        /* section::before{
+            content:"this is a content" ;
+        }
+
+        section::after{
+            content:"this is a content" ;
+        } */
+
+        h1{
+            font-size: 4rem;
+        }
+        p{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class ="navigation">
+                <li class="item">Home</li>
+                <li class="item">About</li>
+                <li class="item">Services</li>
+                <li class="item">Contact Us</li>
+                                       
+            </ul>
+
+        </nav>
+     
+    </header>
+     <section>
+            <h1>Welcome to Coding World</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut cumque sapiente, debitis facilis aspernatur necessitatibus earum minima numquam consectetur? Voluptatibus necessitatibus optio distinctio esse dolorem, ab voluptatum, totam magnam perferendis nihil, labore molestias eaque.</p>
+        </section>
+        <hr>
+    
+</body>
+</html>

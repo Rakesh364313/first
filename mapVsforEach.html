@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const number=[1,2,3,4,5,6,7,8,9];
+        number.forEach((num)=>console.log(num*2));  //for each kuchh bhi return nhi karta h
+
+        function double(m){
+            return m*2;
+        }
+        let newArr = number.forEach(double);
+        console.log(newArr); //return newArr nhi hoga kyu ki foreach ka use kiya h to
+
+        //isko solve karne ke liye map function ka use karte h
+        let newArr1 = number.map(double); // ye new array banakr return karta h
+        console.log(newArr1);
+
+          const number1=[1,2,3,4,5,6,7,8,9];
+          let ans = number.find((num)=> num===4); //3 === funtion give value in array if find it
+          console.log(ans);
+
+    </script>
+    
+</body>
+</html>

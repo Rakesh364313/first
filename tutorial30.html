@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        .box{
+            font-size: 72px;
+            background-color: aqua;
+            color: white;
+            text-align: center;
+            display: none;
+        }
+        /* km se km zero or maximum 500px ke ander h to jo media ke ander likha h vo lagu ho jayega */
+            @media only screen and (max-width:300px){
+                #box-1{
+                    display: block;
+                    background-color: blueviolet;
+                }
+
+            }  
+                /*jb size 300 se 500px ke bich me h to box-2  ki dispaly block ho jayegi  */
+             @media only screen and (max-width:500px) and (min-width:300px){
+                #box-2{
+                    display: block;
+                    background-color: brown;
+                }
+
+            }  
+             @media only screen and (max-width:800px) and (min-width:500px){
+                #box-3{
+                    display: block;
+                    background-color: rgb(13, 138, 150);
+                }
+
+            }  
+             @media only screen and (min-width:800px){
+                #box-4{
+                    display: block;
+                    background-color: rgb(3, 105, 34);
+                }
+
+            }                            
+
+    </style>
+</head>
+<body>
+   
+        <div class="box" id="box-1">Mai ek iphone hoon</div>
+        <div class="box" id="box-2">Mai ek Tablet hoon</div>
+        <div class="box" id="box-3">Mai ek Computer hoon</div>
+        <div class="box" id="box-4">Mai ek widescreen hoon</div>
+    
+</body>
+</html>

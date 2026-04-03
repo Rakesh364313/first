@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript SetTimeout and ClearTimeout</title>
+</head>
+<body>
+    <div class="container">
+        Time now is <span id="time"></span>
+    </div>
+    <script>
+        console.log("This is tutorial 58");
+        // setTimeout--> Allows us to run the funtion once after the interval of time
+       // clearTimeout--> Allows us to run the funtion repeatedly  after the interval of time
+
+       function greet(){
+         console.log("Hello Good Morning ");
+       }
+       setTimeout(greet,5000);  // 5 sec ke baad greet function run hoga  yho 5000mili sec h or first argument function ko likhte
+      
+       // 2nd method to declear
+        function greet(name){
+         console.log("Hello Good Morning "+name);
+       }
+      timeOut = setTimeout(greet,5000,"Harry");
+      //    cleartime out ke baad hm kuchh change nhi ke skte h
+          clearTimeout(timeOut);
+        
+        // 3rd method to declear
+       function greet(name ,byText){
+         console.log("Hello Good Morning "+name+" "+byText);
+       }
+       setTimeout(greet,5000,"Harry","Take care");
+
+
+
+
+     setInterval(greet,1000,"RAKESH","Dood Night"); // yhi 1 sec ke baad time 1sec ke increase hoga
+
+    //  intervalId = setInterval(greet,1000,"RAKESH","Dood Night");
+    //  clearInterval(intervalId);
+
+    function displayTime(){
+        time = new Date();
+        console.log(time);
+        documents.getElementsById('time').innerHTML = time;
+    }
+    setInterval(displayTime, 1000);
+
+
+
+
+
+
+
+
+       setTimeout(greet(),2000); //wrong as it is calling the function inside kyuki yha hmane greet ke aage brakit() use kiya h uper settime me only function name ko likhte h
+    </script>
+
+    
+</body>
+</html>

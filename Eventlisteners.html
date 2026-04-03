@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="block">
+        <p id="rakesh">Wel come to my Web side</p>
+    </nav>
+    <div class="block">
+        <h4 id="kuli">Hey There,My name is <span  id="username">Rakesh Prajapat:</span></h4>
+        <p class="pragraph">Here is code for you</p>
+        <pre><code>console.log("I am Rakesh Prajapat")</code></pre>
+    </div>
+    <div>
+        <div>
+            <h3>This is Div 2</h3>
+        </div>
+    </div>
+    <!-- 1 st method -->
+    <!-- <button onclick="handleButtonClick()">Click Me</button>
+
+    <script>
+        function handleButtonClick(){
+            console.log("That Button is Clicked");
+            alert("Hey I am clicked");
+        }
+    </script> -->
+
+    <!-- 2 nd method -->
+     <button id ="clickButton">Click Me</button>
+    <script>
+        const ra = document.getElementById("clickButton");
+         ra.onclick = function(){  // ra.onclick = () => {  aesa bhi likh skte h
+            console.log("Hey I am clicked");
+         };
+
+         // 2 nd method to declear 
+          const ra1 = document.getElementById("clickButton");
+         ra1.addEventListener("click",()=>{
+            console.log("I am clicked");
+         })     //addEventListener(event,callbackfunction)
+     
+      const ra2 = document.getElementById("clickButton");
+      const p = document.getElementById("kuli");
+     ra2.addEventListener("click",()=>{
+        p.style.color ="red";
+     })
+
+     //toggle color
+     
+     ra2.addEventListener("click",()=>{
+        if(p.style.color==="red"){
+             p.style.color ="blue";
+        }
+        else{
+            p.style.color ="red";
+        }
+        
+     })
+    </script>
+    <script>
+    const allChildren = document.querySelector("body").children; // body ke children
+    for(let i=0 ;i<allChildren.length;i++){
+        allChildren.item(i).addEventListener("click",()=>{
+            allChildren.item(i).remove();
+        })
+    }
+      
+    </script>
+</body>
+</html>

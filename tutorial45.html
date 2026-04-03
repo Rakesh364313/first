@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid + Media Queries</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-areas:
+                'navbar navbar navbar navbar'
+                'section section section aside'
+                'footer footer footer footer';
+
+        }
+
+        @media only screen and (max-width:300px) {
+            body {
+
+                background-color: blueviolet;
+            }
+
+        }
+
+        /*jb size 300 se 500px ke bich me h to box-2  ki dispaly block ho jayegi  */
+        @media only screen and (max-width:500px) and (min-width:300px) {
+            body {
+
+                background-color: rgb(29, 143, 69);
+            }
+
+        }
+
+        @media only screen and (max-width:800px) and (min-width:500px) {
+            body {
+
+                background-color: rgb(185, 195, 8);
+            }
+
+        }
+
+        @media only screen and (min-width:800px) {
+            body {
+
+                background-color: rgb(183, 124, 14);
+            }
+        }
+
+         nav{
+            grid-area: navbar;
+        }
+
+        .bdr {
+            border: 2px solid black;
+            padding: 23px;
+            background-color: wheat;
+        }
+
+        section {
+            grid-area: section;
+        }
+
+        aside {
+            grid-area: aside;
+        }
+
+        footer {
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="bdr">
+            Home About Contact
+        </nav>
+
+        <section class="bdr">
+            <h2>Learn CSS in Hindi</h2>
+        </section>
+
+        <aside class="bdr">
+            <h1>More about us</h1>
+        </aside>
+    </div>
+    <footer class="bdr">copyright codewith harry</footer>
+
+</body>
+
+</html>

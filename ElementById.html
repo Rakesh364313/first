@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <style>
+        .color{
+            color: aqua;
+            background-color: antiquewhite;
+        }
+     </style>
+
+    <nav class="block">
+        <p id="rakesh">Wel come to my Web side</p>
+    </nav>
+    <div class="block">
+        <h4>Hey There,My name is <span class="colors"  id="username">Rakesh Prajapat:</span></h4>
+        <p class="pragraph">Here is code for you</p>
+        <pre><code>console.log("I am Rakesh Prajapat")</code></pre>
+    </div>
+    <div>
+        <div>
+            <h3>This is Div 2</h3>
+        </div>
+    </div>
+    <script>
+        const el = document.getElementById('username');
+        el.innerText="Kuldeep Joshi";
+        el.style.textDecoration ="underline";  //under line ke liye
+        el.style.color = 'blue';
+     // user name ki parents class h4 h
+       el.parentElement.style.background ="red";
+
+        // ab bina class ka use kiye change aese karte h
+      const ra = document.getElementById("rakesh");
+      ra.classList.add("colors");  //aesa likh kar class ko add kar skte h
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,30 @@
+.btn{
+            margin: auto 400px;
+            background-color: white;
+            text-align: center;
+ } 
+
+
+
+        .name{
+           margin: auto 400px;
+
+            border-radius: 40px;
+            text-align: center;
+        }
+        .passw{
+             margin: auto 400px;
+            border-radius: 40px;
+             text-align: center;
+
+        }
+        #rakesh{
+             margin: auto 400px;
+            border-radius: 40px;
+             text-align: center;
+        }
+        .prajapat{
+             margin: auto 400px;
+            border-radius: 40px;
+             text-align: center;
+        }
